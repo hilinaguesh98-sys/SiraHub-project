@@ -13,7 +13,6 @@ import {
   Users, 
   Award, 
   ExternalLink, 
-  Github, 
   Building2, 
   Check, 
   ChevronRight,

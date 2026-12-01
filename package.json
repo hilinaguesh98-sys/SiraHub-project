@@ -1,0 +1,10 @@
+{
+  "name": "sirahub-workspace",
+  "private": true,
+  "scripts": {
+    "dev": "cd sirahub && npm run dev",
+    "build": "cd sirahub && npm run build",
+    "start": "cd sirahub && npm run start",
+    "lint": "cd sirahub && npm run lint"
+  }
+}

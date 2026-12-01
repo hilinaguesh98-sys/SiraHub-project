@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { Modal } from "@/components/ui/Modal";
 import { Button } from "@/components/ui/Button";
-import { Github, Globe, UploadCloud, FileText, CheckCircle2 } from "lucide-react";
+import { Globe, UploadCloud, FileText, CheckCircle2 } from "lucide-react";
+import { GithubIcon } from "@/components/ui/Icons";
 
 export function ChallengeSubmissionModal({
   isOpen,
@@ -46,7 +47,7 @@ export function ChallengeSubmissionModal({
       <form onSubmit={handleSubmit} className="space-y-4">
         <div>
           <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1.5 flex items-center gap-1.5">
-            <Github className="w-3.5 h-3.5 text-slate-900" />
+            <GithubIcon className="w-3.5 h-3.5 text-slate-900" />
             GitHub Repository URL *
           </label>
           <input

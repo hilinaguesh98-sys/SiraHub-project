@@ -7,7 +7,6 @@ import {
   Clock, 
   Users, 
   CheckCircle2, 
-  Github, 
   Globe, 
   UploadCloud, 
   FileText, 
@@ -20,6 +19,7 @@ import {
   Sparkles,
   Terminal
 } from "lucide-react";
+import { GithubIcon } from "@/components/ui/Icons";
 import { Badge } from "@/components/ui/Badge";
 import { Button } from "@/components/ui/Button";
 import { SKILL_CHALLENGES } from "@/data/mockData";
@@ -289,7 +289,7 @@ export function ProductCard({ title, priceETB, image }) {
             <form onSubmit={handleSubmit} className="space-y-4">
               <div>
                 <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1.5 flex items-center gap-1.5">
-                  <Github className="w-4 h-4 text-slate-900" />
+                  <GithubIcon className="w-4 h-4 text-slate-900" />
                   GitHub Repository URL *
                 </label>
                 <input

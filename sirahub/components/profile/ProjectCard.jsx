@@ -1,8 +1,9 @@
 "use client";
 
 import React from "react";
-import { Github, ExternalLink, ShieldCheck, Heart } from "lucide-react";
+import { ExternalLink, ShieldCheck, Heart } from "lucide-react";
 import { Badge } from "@/components/ui/Badge";
+import { GithubIcon } from "@/components/ui/Icons";
 
 export function ProjectCard({ project }) {
   return (
@@ -61,7 +62,7 @@ export function ProjectCard({ project }) {
                 rel="noreferrer"
                 className="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-700 hover:text-slate-900 bg-slate-100 hover:bg-slate-200 px-3 py-1.5 rounded-lg transition-colors"
               >
-                <Github className="w-3.5 h-3.5" />
+                <GithubIcon className="w-3.5 h-3.5" />
                 <span>GitHub Code</span>
               </a>
             )}

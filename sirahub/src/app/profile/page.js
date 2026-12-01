@@ -12,7 +12,6 @@ import {
   Share2, 
   Edit3, 
   ExternalLink, 
-  Github, 
   CheckCircle2, 
   Award, 
   Code2, 
